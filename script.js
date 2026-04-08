@@ -15,6 +15,7 @@ const chartLabels = Array(MAX_POINTS).fill("");
 const ZONE_COLORS = ["#378add", "#27a06e", "#f0a500", "#e05c00", "#c0392b"];
 
 // my zones based on RHF 45 and max. HR 198
+// HRR = 198 - 45 = 153
 /*                 min  max
 Zone 1	40 - 60 %	 106	137
 Zone 2	60 - 70 %	 138	152
